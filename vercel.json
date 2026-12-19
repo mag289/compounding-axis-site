@@ -1,1 +1,11 @@
-{"cleanUrls":true,"trailingSlash":false}
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/wired-different",
+      "destination": "https://www.compoundinglab.ai/wired-different",
+      "permanent": false
+    }
+  ]
+}
