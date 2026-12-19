@@ -6,6 +6,21 @@
       "source": "/wired-different",
       "destination": "https://www.compoundinglab.ai/wired-different",
       "permanent": false
+    },
+    {
+      "source": "/refund",
+      "destination": "https://checkout.compoundingaxis.com/refund-policy",
+      "permanent": false
+    },
+    {
+      "source": "/terms",
+      "destination": "https://checkout.compoundingaxis.com/terms",
+      "permanent": false
+    },
+    {
+      "source": "/privacy",
+      "destination": "https://checkout.compoundingaxis.com/privacy",
+      "permanent": false
     }
   ]
 }
