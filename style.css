@@ -1,5 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap');
-:root{--ink:#13283a;--muted:#4f5f6b;--soft:#62717d;--line:#d8d0c3;--bg:#fffdf8;--tint:#f6f0e5;--accent:#c96d3b;--accent-dark:#a9552a;--navy:#07192b;--navy-2:#0b2238;--navy-3:#102b43;--ivory:#f6f0e5;--fill:#fff1c2;--fill-line:#df8754}
+:root{--ink:#13283a;--muted:#4f5f6b;--soft:#62717d;--line:#d8d0c3;--bg:#fffdf8;--tint:#f6f0e5;--accent:#a55930;--accent-dark:#9a4d26;--navy:#07192b;--navy-2:#0b2238;--navy-3:#102b43;--ivory:#f6f0e5;--fill:#fff1c2;--fill-line:#df8754}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;font-family:'Source Sans 3',Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:17px}
@@ -73,3 +73,6 @@ section.dark .card{background:var(--navy-3);border-color:#304457}section.dark .c
 h1,h2{text-wrap:balance}
 .hero.light .card{background:#fffdf8;border-color:var(--line);color:var(--ink)}.hero.light .card p,.hero.light .card li{color:var(--muted)}.hero.light .num{color:var(--accent)}
 section.dark a:not(.btn){color:#df8754}
+
+/* Contrast: lighter text colours where these sit on navy */
+.hero:not(.light){--soft:#8e9ca7}
